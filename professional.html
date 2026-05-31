@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>المسار المهني</title>
+
+<!-- أيقونة المدرسة -->
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4207/4207247.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+/* ================= HEADER ================= */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(90,0,25,0.88);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+color:#f5d27a;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#f5d27a;
+}
+
+/* ================= TITLE ================= */
+
+.title{
+margin-top:120px;
+text-align:center;
+font-size:45px;
+color:#f5d27a;
+}
+
+/* ================= CARDS ================= */
+
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+padding:50px;
+}
+
+/* الكاردات الرئيسية */
+
+.card{
+width:300px;
+background:#141414;
+border-radius:20px;
+overflow:hidden;
+text-align:center;
+transition:0.4s;
+border:1px solid #222;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+color:#f5d27a;
+margin:15px 0;
+}
+
+.card p{
+padding:0 15px 20px;
+line-height:1.8;
+}
+
+/* ================= SECTIONS ================= */
+
+.section{
+padding:120px 10%;
+margin-top:20px;
+scroll-margin-top:120px;
+}
+
+/* حركة ظهور السكشنات */
+
+.hidden-section{
+opacity:0;
+transform:translateY(100px);
+transition:1.2s ease;
+}
+
+.show-section{
+opacity:1;
+transform:translateY(0);
+}
+
+.section h2{
+color:#f5d27a;
+font-size:40px;
+margin-bottom:20px;
+}
+
+/* تعريف التخصص */
+
+.definition{
+background:#141414;
+padding:25px;
+border-radius:15px;
+margin-bottom:25px;
+line-height:2;
+border:1px solid #222;
+}
+
+/* حركة الكاردات الرئيسية */
+
+.main-card{
+opacity:0;
+transform:translateY(60px);
+animation:showCards 1s forwards;
+}
+
+.main-card:nth-child(1){
+animation-delay:0.2s;
+}
+
+.main-card:nth-child(2){
+animation-delay:0.5s;
+}
+
+.main-card:nth-child(3){
+animation-delay:0.8s;
+}
+
+@keyframes showCards{
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">المسار المهني</div>
+
+<nav>
+<a href="index.html.html">الرئيسية</a>
+<a href="#business">إدارة الأعمال</a>
+<a href="#it">تكنولوجيا المعلومات</a>
+<a href="#child">تربية الطفل</a>
+</nav>
+</header>
+
+<div class="title"> التخصصات في المسار المهني BTEC </div>
+
+<!-- ================= CARDS ================= -->
+
+<div class="cards">
+
+<div class="card main-card" onclick="document.getElementById('business').scrollIntoView({behavior:'smooth'})">
+<img src="https://wallpapers.com/images/hd/marketing-business-meeting-hrl24g7x7yh21iw4.jpg">
+<h3>تخصص إدارة الأعمال</h3>
+<p>تخصص يهتم بالإدارة والتخطيط وإدارة الشركات والمشاريع.</p>
+</div>
+
+<div class="card main-card" onclick="document.getElementById('it').scrollIntoView({behavior:'smooth'})">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+<h3>تخصص تكنولوجيا المعلومات</h3>
+<p>تخصص حديث في البرمجة والشبكات والأنظمة الذكية.</p>
+</div>
+
+<div class="card main-card" onclick="document.getElementById('child').scrollIntoView({behavior:'smooth'})">
+<img src="https://2.bp.blogspot.com/-LOQZIN7VGSI/W5K_CsbzRhI/AAAAAAAALHU/a653as5ZwAwYrRNWulJ5H8OBRz0HYl5gACLcBGAs/s1600/IMG_0007.jpg">
+<h3>تخصص تربية طفل</h3>
+<p>يهتم بتعليم الأطفال وتطوير مهاراتهم التربوية والنفسية.</p>
+</div>
+
+</div>
+
+<!-- ================= BUSINESS ================= -->
+
+<section id="business" class="section hidden-section">
+
+<h2>تخصص إدارة الأعمال</h2>
+
+<div class="definition">
+إدارة الأعمال في نظام BTEC هو تخصص يزوّد الطالب بالمعرفة والمهارات العملية في مجالات التسويق، الإدارة المالية، والخدمات اللوجستية، مع التركيز على تطوير القدرات الشخصية والمهنية. يوفّر أساسًا قويًا للنمو الشخصي والمهني، ويؤهل المتعلم لدخول سوق العمل مباشرة أو متابعة دراسته الجامعية. كما يمنح الطالب خبرة واقعية عبر وحدات تعليمية تجمع بين الجانب النظري والتطبيقي.
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>المجالات الجامعية</h3>
+
+<p>-إدارة أعمال.</p>
+<p>-التسويق.</p>
+<p>-إدارة الشراء والتزويد.</p>
+<p>-قانون الأعمال.</p>
+<p>-إدارة الموارد البشرية.</p>
+<p>-الريادة وإدارة الأعمال المصفرة.</p>
+<p>-المحاسبة والتمويل.</p>
+
+</div>
+
+<div class="card">
+<h3>ميزات التخصص</h3>
+
+<p>
+مرونة في اختيار المسار بين التسويق، الإدارة، التمويل، والموارد البشرية.
+</p>
+
+<p>
+التركيز على التعلم العملي من خلال مشاريع وتطبيقات واقعية مرتبطة بسوق العمل.
+</p>
+
+<p>
+اعتماد دولي للشهادات مما يفتح المجال لإكمال الدراسة الجامعية أو العمل عالميًا.
+</p>
+
+<p>
+تنمية المهارات الشخصية مثل التواصل، حل المشكلات، والعمل الجماعي.
+</p>
+
+<p>
+تأهيل مباشر لسوق العمل في مجالات الإدارة، الاستشارات، التمويل، أو تطوير استراتيجيات الأعمال.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= IT ================= -->
+
+<section id="it" class="section hidden-section">
+
+<h2>تخصص تكنولوجيا المعلومات</h2>
+
+<div class="definition">
+تخصص تكنولوجيا المعلومات في نظام BTEC يزوّد الطالب بالمعرفة الأساسية والمهارات التقنية في البرمجة، تحليل البيانات، الشبكات، والذكاء الاصطناعي. يركّز على التطبيقات العملية والمشاريع الواقعية التي تمنح خبرة مباشرة في حل المشكلات التقنية. كما يؤهل الطالب للعمل في مجالات البرمجة، تطوير الشبكات، أو متابعة دراسته في التعليم العالي.
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>المجالات الجامعية</h3>
+
+<p>-الذكاء الإصطناعي.</p>
+<p>-الأمن السيبراني.</p>
+<p>-تحليل البيانات.</p>
+<p>-الحوسبة.</p>
+<p>-هندسة شبكات.</p>
+<p>-هندسة البرمجيات.</p>
+<p>-تطوير التطبيقات وفحصها.</p>
+
+</div>
+
+<div class="card">
+<h3>ميزات التخصص</h3>
+
+<p>
+يتعلم الطالب البرمجة، تحليل البيانات، الشبكات، الذكاء الاصطناعي، الأمن السيبراني، والحوسبة السحابية.
+</p>
+
+<p>
+يعتمد على مشاريع واقعية وتطبيقات عملية لحل مشكلات تكنولوجية حقيقية.
+</p>
+
+<p>
+يشمل 720 ساعة تدريبية في المستوى المتقدم (المستوى 3) لتعميق المهارات التقنية.
+</p>
+
+<p>
+يؤهل للعمل مباشرة في مجالات البرمجة، تطوير الشبكات، الدعم الفني، أو الحلول التكنولوجية.
+</p>
+
+<p>
+يمنح شهادة معترف بها دولياً تسمح بدخول سوق العمل أو إكمال الدراسة الجامعية.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CHILD ================= -->
+
+<section id="child" class="section hidden-section">
+
+<h2>تخصص تربية طفل</h2>
+
+<div class="definition">
+
+هو تخصص مهني معتمد عالمياً من شركة Pearson BTEC يركز على تطوير مهارات الطلاب في رعاية وتنمية الأطفال من عمر 3 إلى 5 سنوات. يغطي التخصص مواضيع مثل النمو الشخصي والمهني، حماية الطفل، اللعب والتعلم، ودعم الأطفال ذوي الاحتياجات الخاصة. يؤهل هذا التخصص الطالب للعمل مباشرة في قطاع الحضانات ورياض الأطفال أو إكمال الدراسة الجامعية
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>المجالات الجامعية</h3>
+
+<p>-دراسات الطفولة المبكرة.</p>
+<p>-علم نفس الطفل ونموه.</p>
+<p>-القيادة والإدارة في التربية المبكرة.</p>
+<p>-التربية الخاصة ودعم ذوي الاحتياجات.</p>
+<p>-الرعاية الاجتماعية والمجتمعية للطفل.</p>
+
+</div>
+
+<div class="card">
+
+<h3>ميزات التخصص</h3>
+
+<p>
+شهادة معترف بها دولياً من شركة Pearson تسمح بالعمل أو الدراسة في أي دولة.
+</p>
+
+<p>
+يعتمد على التدريب العملي والمشاريع الحقيقية في دور الحضانة والمدارس.
+</p>
+
+<p>
+يغطي مهارات مطلوبة بشدة مثل حماية الطفل، الصحة، والبيئات التعليمية الشاملة.
+</p>
+
+<p>
+يتضمن 750 ساعة تدريب ميداني في ثلاث فئات عمرية مختلفة.
+</p>
+
+<p>
+يمكن الطالب من العمل فوراً كمعلم طفولة مبكرة أو مدير حضانة.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+const sections = document.querySelectorAll('.hidden-section');
+
+window.addEventListener('scroll', () => {
+
+sections.forEach(section => {
+
+const top = section.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 120){
+
+section.classList.add('show-section');
+
+}else{
+
+section.classList.remove('show-section');
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

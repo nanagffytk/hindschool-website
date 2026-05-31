@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مدرسة هند بنت عتبة</title>
+
+<!-- لوجو المدرسة -->
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4207/4207247.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.55);
+backdrop-filter:blur(10px);
+z-index:1000;
+box-shadow:0 4px 20px rgba(0,0,0,0.5);
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:white;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:18px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#7a0019;
+}
+
+/* ================= SLIDER ================= */
+
+.slider{
+width:100%;
+height:100vh;
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+opacity:0;
+animation:slider 12s infinite;
+}
+
+.slide img{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(45%);
+}
+
+.slide-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:65px;
+font-weight:bold;
+text-shadow:0 0 25px rgba(0,0,0,0.9);
+color:#ffffff;
+}
+
+/* كل صورة ثانيتين */
+
+.slide:nth-child(1){
+animation-delay:0s;
+}
+
+.slide:nth-child(2){
+animation-delay:2s;
+}
+
+.slide:nth-child(3){
+animation-delay:4s;
+}
+
+.slide:nth-child(4){
+animation-delay:6s;
+}
+
+.slide:nth-child(5){
+animation-delay:8s;
+}
+
+.slide:nth-child(6){
+animation-delay:10s;
+}
+
+@keyframes slider{
+
+0%{
+opacity:0;
+transform:translateX(120px) scale(1.05);
+}
+
+8%{
+opacity:1;
+transform:translateX(0px) scale(1);
+}
+
+20%{
+opacity:1;
+transform:translateX(0px) scale(1);
+}
+
+28%{
+opacity:0;
+transform:translateX(-120px) scale(1.05);
+}
+
+100%{
+opacity:0;
+}
+
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+padding:120px 10%;
+text-align:center;
+transition:1s;
+}
+
+.about h2{
+font-size:55px;
+margin-bottom:30px;
+color:#7a0019;
+}
+
+.about p{
+font-size:23px;
+line-height:2;
+color:#ddd;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding-bottom:40px;
+}
+
+.stat-box{
+width:280px;
+background:#151515;
+padding:40px;
+border-radius:25px;
+transition:0.5s;
+box-shadow:0 0 25px rgba(0,0,0,0.5);
+border:1px solid #1f1f1f;
+}
+
+.stat-box:hover{
+transform:translateY(-15px) scale(1.03);
+border-color:#7a0019;
+}
+
+.stat-box h3{
+font-size:60px;
+color:#7a0019;
+margin-bottom:15px;
+}
+
+.stat-box p{
+font-size:24px;
+}
+
+/* ================= الإدارة ================= */
+
+.management{
+text-align:center;
+padding-bottom:100px;
+}
+
+.management-btn{
+display:inline-block;
+padding:16px 45px;
+background:#7a0019;
+color:white;
+text-decoration:none;
+font-size:24px;
+border-radius:15px;
+transition:0.4s;
+box-shadow:0 0 20px rgba(122,0,25,0.5);
+}
+
+.management-btn:hover{
+background:#520011;
+transform:scale(1.05);
+}
+
+/* ================= CARDS ================= */
+.cards{
+display:flex;
+justify-content:center;
+align-items:stretch;
+gap:20px;
+flex-wrap:nowrap;
+padding:40px 2% 120px;
+}
+
+.card{
+width:280px;
+background:#141414;
+border-radius:25px;
+overflow:hidden;
+transition:0.5s;
+box-shadow:0 0 25px rgba(0,0,0,0.5);
+border:1px solid #1d1d1d;
+}
+
+.card:hover{
+transform:translateY(-15px);
+border-color:#7a0019;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+transition:0.5s;
+}
+
+.card:hover img{
+transform:scale(1.1);
+}
+
+.card-content{
+padding:25px;
+text-align:center;
+}
+
+.card-content h3{
+font-size:32px;
+margin-bottom:15px;
+color:#7a0019;
+}
+
+.card-content p{
+line-height:1.8;
+color:#ccc;
+margin-bottom:20px;
+}
+
+.card-content a{
+display:inline-block;
+padding:12px 30px;
+background:#7a0019;
+border-radius:10px;
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+.card-content a:hover{
+background:#520011;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+background:#050505;
+padding:60px 10%;
+text-align:center;
+border-top:1px solid #222;
+}
+
+footer h2{
+font-size:35px;
+margin-bottom:20px;
+color:#7a0019;
+}
+
+footer p{
+color:#999;
+margin:10px 0;
+}
+
+.footer-links{
+margin-top:20px;
+}
+
+.footer-links a{
+color:white;
+text-decoration:none;
+margin:0 12px;
+transition:0.3s;
+}
+
+.footer-links a:hover{
+color:#7a0019;
+}
+
+/* ================= ANIMATION ================= */
+
+.hidden{
+opacity:0;
+transform:translateY(80px);
+transition:1s;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">مدرسة هند بنت عتبة</div>
+
+<nav>
+
+<a href="professional.html">المسارالمهني</a>
+<a href="academic.html">المسارالأكاديمي</a>
+<a href="achievement.html">الإنجاز التكنولوجي</a>
+<a href="developer.html">من طور الموقع</a>
+<a href="https://www.facebook.com/share/1LHvV75SYr/">تواصل معنا </a>
+
+</nav>
+
+</header>
+
+<!-- ================= SLIDER ================= -->
+
+<section class="slider">
+
+<!-- صورة المدرسة أول صورة -->
+
+<div class="slide">
+<img src="https://www.sweco.fi/wp-content/uploads/sites/7/2021/05/Aurinkokivi2-1260x750.jpg">
+<div class="slide-text">مدرسة هند بنت عتبة</div>
+</div>
+
+<!-- الطلاب -->
+
+<div class="slide">
+<img src="images/غرفة الصف.png">
+</div>
+
+<!-- أكاديمي -->
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1600&auto=format&fit=crop">
+<div class="slide-text">أكاديمي</div>
+</div>
+
+<!-- تكنولوجيا المعلومات -->
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop">
+<div class="slide-text">تكنولوجيا المعلومات</div>
+</div>
+
+<!-- إدارة اعمال -->
+
+<div class="slide">
+<img src="images/اعمال.png">
+<div class="slide-text">إدارة أعمال</div>
+</div>
+
+<!-- تربية الطفل -->
+
+<div class="slide">
+<img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=1600&auto=format&fit=crop">
+<div class="slide-text">تربية الطفل</div>
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about hidden">
+
+<h2>نبذة عن المدرسة</h2>
+<p>
+تأسست مدرسة هند بنت عتبة الثانوية للبنات كصرحٍ تعليمي خرّج عبر الأجيال آلاف الطالبات في المسارين العلمي والأدبي، ومع التطور الحديث أضافت خلال السنوات الأخيرة المسار المهني التقني لتصنع جيلاً جديداً من الإبداع والتميّز . وأضافت المسارات الأكادمية المختلفة للصف الثاني عشر.
+</p>
+
+</section>
+
+<!-- ================= STATS ================= -->
+
+<section class="stats hidden">
+
+<div class="stat-box">
+<h3>2000</h3>
+<p>عدد الطلاب</p>
+</div>
+
+<div class="stat-box">
+<h3>50+</h3>
+<p>عدد المعلمات</p>
+</div>
+
+<div class="stat-box">
+<h3>52</h3>
+<p>عدد الشعب الصفية</p>
+</div>
+
+</section>
+
+<!-- ================= الإدارة ================= -->
+
+<section class="management hidden">
+
+<a href="MANAGER.html" class="management-btn">
+بإدارة - زينب العليمات
+</a>
+
+</section>
+
+<!-- ================= CARDS ================= -->
+
+<section class="cards hidden">
+
+<div class="card">
+
+<img src="https://mir-s3-cdn-cf.behance.net/projects/404/f93d8c106579793.Y3JvcCw4MzksNjU2LDAsMTQ.jpg">
+
+<div class="card-content">
+
+<h3>المسار المهني</h3>
+
+<p>
+برامج مهنية حديثة ضمن نظام بيتك لإعداد الطالبات لسوق العمل والتخصصات المستقبلية.
+</p>
+
+<a href="professional.html">الدخول</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1400&auto=format&fit=crop">
+
+<div class="card-content">
+
+<h3>المسار الأكاديمي</h3>
+
+<p>
+تعليم أكاديمي متطور يشمل العلوم واللغات والتخصصات المختلفة.
+</p>
+
+<a href="academic.html">الدخول</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://pngmagic.com/webp_images/minimal-graduation-cap-background-hd_2YI8.webp">
+
+<div class="card-content">
+
+<h3>أول إنجاز تكنولوجي</h3>
+
+<p>
+أول إنجاز تكنولوجي في المدرسة بجهود المهندسة غدير خضر.
+</p>
+
+<a href="achievement.html">الدخول</a>
+
+</div>
+
+</div>
+<div class="card">
+
+<img src="images/22.jpg.png">
+
+<div class="card-content">
+
+<h3>تطوير الخريجة نجية حموده العرايشي</h3>
+
+<p>
+    من هي نجية؟ لنرى.........
+
+
+
+<a href="developer.html">الدخول</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>Hind Bent Otbah School</h2>
+
+<p>Empowering Future Generations Through Education & Innovation</p>
+
+<p>Email: info@school.edu</p>
+
+<p>Phone: +962 53127466</p>
+
+<div class="footer-links">
+<a href="HOME.html">Home</a>
+<a href="HOME.html">Programs</a>
+<a href="achievement.html">Achievements</a>
+<a href="https://www.facebook.com/share/1LHvV75SYr/">Contact</a>
+</div>
+
+</footer>
+
+<script>
+
+const hiddenElements = document.querySelectorAll('.hidden');
+
+window.addEventListener('scroll', () => {
+
+hiddenElements.forEach(el => {
+
+const top = el.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 100){
+
+el.classList.add('show');
+
+}else{
+
+el.classList.remove('show');
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>أول إنجاز تكنولوجي</title>
+
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4207/4207247.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#d8b36a;
+color:white;
+overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(90,0,25,0.88);
+backdrop-filter:blur(12px);
+z-index:1000;
+border-bottom:1px solid rgba(255,215,0,0.18);
+box-shadow:0 4px 25px rgba(0,0,0,0.35);
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#f5d27a;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:18px;
+transition:0.4s;
+}
+
+nav a:hover{
+color:#f5d27a;
+}
+
+/* ================= صورة الطالبات ================= */
+
+.hero-image{
+width:85%;
+height:650px;
+overflow:hidden;
+position:relative;
+margin:140px auto 0;
+border-radius:35px;
+box-shadow:0 0 40px rgba(0,0,0,0.35);
+}
+
+.hero-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(45%);
+animation:showImage 1.8s forwards;
+opacity:0;
+transform:scale(1.08);
+}
+
+/* ================= الكلام ================= */
+
+.hero-text{
+background:#3a000f;
+padding:90px 10%;
+text-align:center;
+margin-top:60px;
+}
+
+/* حركة هارفرد */
+
+.hidden{
+opacity:0;
+transform:translateY(100px);
+transition:1.3s ease;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.hero-text h1{
+font-size:65px;
+margin-bottom:35px;
+color:#f5d27a;
+}
+
+.hero-text p{
+font-size:25px;
+line-height:2.2;
+color:#f3f3f3;
+max-width:1200px;
+margin:auto;
+}
+
+/* ================= قسم المعلمة ================= */
+
+.teacher-section{
+padding:120px 8%;
+}
+
+.teacher-box{
+background:#3a000f;
+border-radius:35px;
+padding:50px;
+display:flex;
+align-items:center;
+gap:50px;
+flex-wrap:wrap;
+box-shadow:
+0 0 40px rgba(0,0,0,0.35);
+}
+
+/* صور المعلمة */
+
+.teacher-slider{
+flex:1;
+min-width:320px;
+height:430px;
+position:relative;
+overflow:hidden;
+border-radius:25px;
+}
+
+.teacher-slide{
+position:absolute;
+width:100%;
+height:100%;
+opacity:0;
+animation:teacherSlider 10s infinite;
+}
+
+.teacher-slide img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:25px;
+}
+
+/* خمس صور */
+
+.teacher-slide:nth-child(1){
+animation-delay:0s;
+}
+
+.teacher-slide:nth-child(2){
+animation-delay:2s;
+}
+
+.teacher-slide:nth-child(3){
+animation-delay:4s;
+}
+
+.teacher-slide:nth-child(4){
+animation-delay:6s;
+}
+
+.teacher-slide:nth-child(5){
+animation-delay:8s;
+}
+
+/* كلام المعلمة */
+
+.teacher-text{
+flex:1;
+min-width:320px;
+}
+
+.teacher-text h2{
+font-size:55px;
+margin-bottom:25px;
+color:#f5d27a;
+}
+
+.teacher-text p{
+font-size:23px;
+line-height:2.1;
+color:#f0f0f0;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+margin-top:100px;
+background:#2a000b;
+padding:50px;
+text-align:center;
+}
+
+footer h2{
+font-size:35px;
+margin-bottom:15px;
+color:#f5d27a;
+}
+
+footer p{
+color:#d7d7d7;
+line-height:2;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes showImage{
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+@keyframes teacherSlider{
+
+0%{
+opacity:0;
+transform:translateY(50px) scale(1.08);
+}
+
+10%{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+
+30%{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+
+40%{
+opacity:0;
+transform:translateY(-50px) scale(1.08);
+}
+
+100%{
+opacity:0;
+}
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.hero-image{
+width:95%;
+height:400px;
+}
+
+.hero-text h1{
+font-size:42px;
+}
+
+.hero-text p{
+font-size:20px;
+}
+
+.teacher-text h2{
+font-size:38px;
+}
+
+.teacher-text p{
+font-size:20px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">أول إنجاز تكنولوجي</div>
+
+<nav>
+<a href="index.html.html">الرئيسية</a>
+<a href="developer.html">من طورالموقع</a>
+<a href="https://www.facebook.com/share/1LHvV75SYr/">تواصل معنا</a>
+<a href="#"></a>
+<a href="#"></a>
+</nav>
+
+</header>
+
+<!-- ================= صورة الطالبات ================= -->
+
+<section class="hero-image">
+
+<img src="images/1.1.jpg.png">
+
+</section>
+
+<!-- ================= الكلام ================= -->
+
+<section class="hero-text hidden">
+
+<h1>
+رحلة ثلاث سنوات من الإبداع والإنجاز
+</h1>
+
+<p>
+
+هؤلاء الطالبات يمثلن أول دفعة تكنولوجية متميزة في مدرسة هند بنت عتبة،
+حيث أمضين ثلاث سنوات مليئة بالتعب والطموح والسهر والعمل المستمر.
+
+خلال هذه الرحلة استطعن تطوير مهاراتهن التقنية والإبداعية،
+وإثبات أن الإصرار والشغف قادران على صناعة مستقبل مختلف ومميز.
+
+هذا الإنجاز لم يكن مجرد تخرج،
+بل بداية حقيقية لمسيرة نجاح وإنجازات أكبر في المستقبل.
+
+</p>
+
+</section>
+
+<!-- ================= قسم المعلمة ================= -->
+
+<section class="teacher-section hidden">
+
+<div class="teacher-box">
+
+<!-- صور المعلمة -->
+
+<div class="teacher-slider">
+
+<div class="teacher-slide">
+<img src="images/1.jpg.png">
+</div>
+
+<div class="teacher-slide">
+<img src="images/2.jpg.png">
+</div>
+
+<div class="teacher-slide">
+<img src="images/3.jpg.png">
+</div>
+
+<div class="teacher-slide">
+<img src="images/4.jpg.png">
+</div>
+
+<div class="teacher-slide">
+<img src="images/5.jpg.png">
+</div>
+
+</div>
+
+<!-- كلام المعلمة -->
+
+<div class="teacher-text">
+
+<h2>
+المهندسة المشرفة على الإنجاز
+</h2>
+
+<p>
+
+بجهودها المستمرة، ومتابعتها اليومية، وشغفها الكبير بالتكنولوجيا والتعليم،
+ساهمت المعلمة في بناء هذا الإنجاز منذ بدايته وحتى لحظة التخرج.
+
+حرصت طوال السنوات الثلاث على تطوير مهارات الطالبات،
+وتقديم الدعم الأكاديمي والتقني لهن،
+كما واصلت تطوير نفسها من خلال الدراسات المستمرة ومواكبة أحدث التقنيات التعليمية.
+
+وكان لهذا التفاني والإصرار أثر كبير في نجاح الطالبات وتحقيق هذا الإنجاز المميز.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>Technology Achievement</h2>
+
+<p>
+First Technological Graduation Achievement - Hind Bent Otbah School
+</p>
+
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+
+<script>
+
+const hiddenElements = document.querySelectorAll('.hidden');
+
+window.addEventListener('scroll', () => {
+
+hiddenElements.forEach(el => {
+
+const top = el.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 100){
+
+el.classList.add('show');
+
+}else{
+
+el.classList.remove('show');
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+
+</html>

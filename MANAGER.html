@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>إدارة مس زينب</title>
+
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4207/4207247.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(90,0,25,0.88);
+z-index:1000;
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:28px;
+color:#f5d27a;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin:0 12px;
+text-decoration:none;
+transition:0.3s;
+font-size:18px;
+}
+
+nav a:hover{
+color:#f5d27a;
+}
+
+/* ================= MAIN SECTION ================= */
+
+.main-section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:170px 8% 100px;
+}
+
+/* ================= CARD ================= */
+
+.manager-card{
+
+width:100%;
+max-width:1300px;
+
+background:#141414;
+border:1px solid #2a2a2a;
+
+border-radius:35px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+gap:40px;
+
+padding:50px;
+
+overflow:hidden;
+
+box-shadow:0 0 40px rgba(0,0,0,0.5);
+
+opacity:0;
+transform:translateX(1200px);
+
+animation:cardMove 0.9s ease forwards;
+
+}
+
+@keyframes cardMove{
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+/* ================= TEXT ================= */
+
+.text-side{
+flex:1;
+}
+
+.text-side h1{
+font-size:52px;
+color:#f5d27a;
+margin-bottom:25px;
+}
+
+.text-side p{
+font-size:22px;
+line-height:2.3;
+color:#eeeeee;
+}
+
+/* ================= SLIDER ================= */
+
+.slider-side{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.slider{
+
+width:100%;
+max-width:500px;
+height:550px;
+
+border-radius:30px;
+
+overflow:hidden;
+
+position:relative;
+
+border:3px solid #5a0019;
+
+box-shadow:0 0 25px rgba(90,0,25,0.5);
+
+}
+
+.slide{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+opacity:0;
+
+animation:slider 10s infinite; /* ✅ تقليل الوقت */
+
+}
+
+.slide img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* ✅ فقط صورتين */
+
+.slide:nth-child(1){
+animation-delay:0s;
+}
+
+.slide:nth-child(2){
+animation-delay:5s;
+}
+
+/* ================= SLIDER ANIMATION ================= */
+
+@keyframes slider{
+
+0%{
+opacity:0;
+transform:scale(1.05);
+}
+
+10%{
+opacity:1;
+transform:scale(1);
+}
+
+40%{
+opacity:1;
+}
+
+50%{
+opacity:0;
+transform:scale(1.05);
+}
+
+100%{
+opacity:0;
+}
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+background:#5a0019;
+padding:30px;
+text-align:center;
+font-size:18px;
+color:white;
+border-top:2px solid #f5d27a;
+}
+
+footer span{
+color:#f5d27a;
+font-weight:bold;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+.manager-card{
+flex-direction:column;
+text-align:center;
+}
+
+.text-side h1{
+font-size:40px;
+}
+
+.text-side p{
+font-size:19px;
+}
+
+.slider{
+height:450px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">إدارة المدرسة</div>
+
+<nav>
+
+<a href="index.html.html">الرئيسية</a>
+
+<a href="#manager"></a>
+
+</nav>
+
+</header>
+
+<section class="main-section" id="manager">
+
+<div class="manager-card">
+
+<div class="text-side">
+
+<h1>إدارة-زينب للمدرسة</h1>
+
+<p>
+تتميز إدارة المدرسة بقيادة مميزة تسعى دائماً إلى تطوير الطالبات أكاديمياً وشخصياً،
+حيث تعمل المديرة زينب بكل اهتمام ومحبة لتوفير بيئة تعليمية آمنة ومريحة تشعر فيها الطالبات وكأنهن داخل عائلة واحدة.
+
+<br><br>
+
+كما تهتم بدعم الإبداع والتفوق وتشجيع الطالبات على تحقيق أهدافهن،
+وتحرص على متابعة كل طالبة والوقوف بجانبها باستمرار،
+مما جعل المدرسة مكاناً مليئاً بالطاقة الإيجابية والنجاح.
+</p>
+
+</div>
+
+<div class="slider-side">
+
+<div class="slider">
+
+<div class="slide">
+<img src="images/IMAGE1.jpg.png">
+</div>
+
+<div class="slide">
+<img src="images/IMAGE2.jpg.png">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+</span>
+
+</footer>
+
+</body>
+
+</html>

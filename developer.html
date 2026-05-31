@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مطورة الموقع</title>
+
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4207/4207247.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(90,0,25,0.88);
+z-index:1000;
+backdrop-filter:blur(8px);
+}
+
+.logo{
+font-size:28px;
+color:#f5d27a;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#f5d27a;
+}
+
+/* ================= MAIN ================= */
+
+.main{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:170px 50px 80px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+position:relative;
+width:1000px;
+min-height:520px;
+background:#141414;
+border-radius:35px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:40px;
+border:2px solid rgba(245,210,122,0.2);
+overflow:hidden;
+
+opacity:0;
+transform:translateX(1800px);
+
+animation:
+slideCrash 1.8s cubic-bezier(.17,.89,.32,1.28) forwards,
+cardCenter 0.5s ease forwards 1.8s;
+}
+
+/* حركة الخبطة */
+
+@keyframes slideCrash{
+
+0%{
+opacity:0;
+transform:translateX(1800px);
+}
+
+70%{
+opacity:1;
+transform:translateX(-420px);
+}
+
+85%{
+transform:translateX(120px);
+}
+
+100%{
+opacity:1;
+transform:translateX(-180px);
+}
+
+}
+
+/* تثبيت بالنص */
+
+@keyframes cardCenter{
+
+0%{
+transform:translateX(-180px);
+}
+
+100%{
+transform:translateX(0);
+}
+
+}
+
+/* ================= البرق ================= */
+
+.spark{
+position:absolute;
+background:#ffd84d;
+border-radius:50%;
+opacity:0;
+z-index:50;
+
+box-shadow:
+0 0 10px #ffd84d,
+0 0 20px #ffd84d,
+0 0 35px #fff0a8;
+
+animation:flash 1.8s ease forwards;
+}
+
+/* أحجام */
+
+.small{
+width:6px;
+height:6px;
+}
+
+.medium{
+width:12px;
+height:12px;
+}
+
+.big{
+width:18px;
+height:18px;
+}
+
+/* أماكن مختلفة */
+
+.spark1{top:70px;left:20px;}
+.spark2{top:120px;left:50px;}
+.spark3{top:170px;left:80px;}
+.spark4{top:220px;left:110px;}
+.spark5{top:270px;left:140px;}
+.spark6{top:320px;left:170px;}
+.spark7{top:100px;left:220px;}
+.spark8{top:160px;left:260px;}
+.spark9{top:240px;left:300px;}
+.spark10{top:80px;left:340px;}
+
+.spark11{top:140px;left:380px;}
+.spark12{top:210px;left:420px;}
+.spark13{top:290px;left:460px;}
+.spark14{top:120px;left:500px;}
+.spark15{top:190px;left:540px;}
+.spark16{top:260px;left:580px;}
+.spark17{top:330px;left:620px;}
+.spark18{top:100px;left:660px;}
+.spark19{top:180px;left:700px;}
+.spark20{top:260px;left:740px;}
+
+/* حركة البرق */
+
+@keyframes flash{
+
+0%{
+opacity:0;
+transform:scale(0);
+}
+
+20%{
+opacity:1;
+transform:scale(1.8);
+}
+
+50%{
+opacity:1;
+}
+
+100%{
+opacity:1;
+transform:translateY(-190px);
+}
+
+}
+
+/* ================= TEXT ================= */
+
+.content{
+width:50%;
+padding-left:20px;
+z-index:5;
+}
+
+.content h1{
+font-size:40px;
+color:#f5d27a;
+margin-bottom:20px;
+line-height:1.5;
+}
+
+.content p{
+font-size:20px;
+line-height:2.2;
+color:#ddd;
+}
+
+/* ================= IMAGE SIDE ================= */
+
+.image-side{
+width:40%;
+position:relative;
+z-index:5;
+}
+
+.slider{
+width:100%;
+height:430px;
+border-radius:30px;
+overflow:hidden;
+position:relative;
+border:2px solid rgba(245,210,122,0.3);
+}
+
+/* الصور */
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+opacity:0;
+animation:slider 6s infinite;
+}
+
+.slide img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* ترتيب الصور */
+
+.slide:nth-child(1){
+animation-delay:0s;
+}
+
+.slide:nth-child(2){
+animation-delay:1.5s;
+}
+
+.slide:nth-child(3){
+animation-delay:3s;
+}
+
+.slide:nth-child(4){
+animation-delay:4.5s;
+}
+
+/* حركة السلايد */
+
+@keyframes slider{
+
+0%{
+opacity:0;
+transform:scale(1.08);
+}
+
+8%{
+opacity:1;
+transform:scale(1);
+}
+
+25%{
+opacity:1;
+}
+
+33%{
+opacity:0;
+}
+
+100%{
+opacity:0;
+}
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+background:rgba(90,0,25,0.88);
+padding:22px;
+text-align:center;
+border-top:1px solid rgba(245,210,122,0.2);
+}
+
+footer p{
+color:#f5d27a;
+font-size:17px;
+letter-spacing:1px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+.card{
+flex-direction:column;
+text-align:center;
+gap:30px;
+padding:30px;
+width:95%;
+}
+
+.content{
+width:100%;
+padding:0;
+}
+
+.image-side{
+width:100%;
+}
+
+.slider{
+height:350px;
+}
+
+.content h1{
+font-size:32px;
+}
+
+.content p{
+font-size:18px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">مطورة الموقع</div>
+
+<nav>
+<a href="index.html.html">الرئيسية</a>
+</nav>
+
+</header>
+
+<section class="main">
+
+<div class="card">
+
+<!-- البرق -->
+
+<div class="spark small spark1"></div>
+<div class="spark medium spark2"></div>
+<div class="spark big spark3"></div>
+<div class="spark small spark4"></div>
+<div class="spark medium spark5"></div>
+<div class="spark big spark6"></div>
+<div class="spark small spark7"></div>
+<div class="spark medium spark8"></div>
+<div class="spark big spark9"></div>
+<div class="spark small spark10"></div>
+
+<div class="spark medium spark11"></div>
+<div class="spark big spark12"></div>
+<div class="spark small spark13"></div>
+<div class="spark medium spark14"></div>
+<div class="spark big spark15"></div>
+<div class="spark small spark16"></div>
+<div class="spark medium spark17"></div>
+<div class="spark big spark18"></div>
+<div class="spark small spark19"></div>
+<div class="spark medium spark20"></div>
+
+<!-- النص -->
+
+<div class="content">
+
+<h1>
+مطورة هذا الموقع<br>
+نجية حموده عبد الكريم العرايشي
+</h1>
+
+<p>
+
+أنا نجية العرايشي، قمت بتطوير هذا الموقع اعتماداً على المهارات التي اكتسبتها خلال ثلاث سنوات بفضل الله من الدراسة والتعلم والتطبيق العملي في المجال التكنولوجي.
+
+عملت على تصميم هذا المشروع ليعكس الإبداع والتنظيم والهوية التقنية الحديثة من اجل توفير أفضل تجربة للمستخدم.
+
+هدفي بإذن الله أن أصل إلى أفضل المشاريع التكنولوجية المتميزة التي تساهم في خدمة وتطوير ورفع مستوى التكنولوجيا في وطني الحبيب الأردن.
+
+</p>
+
+</div>
+
+<!-- الصور -->
+
+<div class="image-side">
+
+<div class="slider">
+
+<div class="slide">
+<img src="images/12.jpg.png">
+</div>
+
+<div class="slide">
+<img src="images/24.jpg.png">
+</div>
+
+<div class="slide">
+<img src="images/36.jpg.png">
+</div>
+
+<div class="slide">
+<img src="images/48.jpg.png">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© جميع الحقوق محفوظة - مطورة الموقع نجية العرايشي
+</p>
+
+</footer>
+
+</body>
+
+</html>
